@@ -1,4 +1,4 @@
-Pour commencer à développer sur Ludos, vous aurez besoin:
+Pour commencer à développer sur Ludos, vous aurez besoin de:
 
 - IntelliJ IDEA
 - Docker
