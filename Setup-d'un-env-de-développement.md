@@ -12,7 +12,7 @@ Afin de contribuer à Ludos en tant que Membre d'EC, vous devez clone plusieurs 
 - [AnimusClient-Paper](https://github.com/efrei-craft/AnimusClient-Paper)
 - [ECATUP](https://github.com/efrei-craft/ECATUP)
 
-Ces trois dépendances doivent être située dans le même dossier que le projet Ludos, une configuration Gradle a été faite pour faire apparaître toutes ces dépendances dans la même solution IntelliJ IDEA. Une fois les repos clonés, vous devez build les dépendances avec Gradle (tâche appelée build dans le projet Ludos). Une fois cela fait, vous devrez être en mesure de voir un dossier run dans le dossier du projet Ludos. Il contiendra le .jar de LudosCore et les jeux séparés en plusieurs jars.
+Ces trois dépendances doivent être situées dans le même dossier que le projet Ludos, une configuration Gradle a été faite pour faire apparaître toutes ces dépendances dans la même solution IntelliJ IDEA. Une fois les repos clonés, vous devez build les dépendances avec Gradle (tâche appelée build dans le projet Ludos). Une fois cela fait, vous devrez être en mesure de voir un dossier run dans le dossier du projet Ludos. Il contiendra le .jar de LudosCore et les jeux séparés en plusieurs jars.
 
 ## Démarrage d'un serveur local
 
