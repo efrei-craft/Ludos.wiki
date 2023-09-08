@@ -1,5 +1,3 @@
-# Développer sur Ludos
-
 Pour commencer à développer sur Ludos, vous aurez besoin:
 
 - IntelliJ IDEA
