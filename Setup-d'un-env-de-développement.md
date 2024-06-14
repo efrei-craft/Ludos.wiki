@@ -28,7 +28,54 @@ Afin de pouvoir récupérer l'image de base des serveurs Mini-jeux d'EC, il y a 
 
 ![](https://i.imgur.com/8lMi0Ce.png)
 
-Vous retrouverez un XML Run Server (une config IntelliJ pour démarrer le serveur) dans le dossier dev dans la racine de Ludos. Ouvrez le fichier et cliquez sur le lien sur le bandeau de warning "Open Configuration".
+Vous devez ensuite créer un fichier appelé : `Run Server.run.xml` dans le dossier dev dans la racine de Ludos et y coller le contenu suivant : 
+```xml
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run Server" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
+    <deployment type="dockerfile">
+      <settings>
+        <option name="imageTag" value="dev.efrei-craft/acp/templates/mini" />
+        <option name="attachToContainerNeeded" value="true" />
+        <option name="containerName" value="ludos_dev" />
+        <option name="contextFolderPath" value="../../EC" />
+        <option name="envVars">
+          <list>
+            <DockerEnvVarImpl>
+              <option name="name" value="ANIMUS_STANDALONE" />
+              <option name="value" value="true" />
+            </DockerEnvVarImpl>
+          </list>
+        </option>
+        <option name="portBindings">
+          <list>
+            <DockerPortBindingImpl>
+              <option name="containerPort" value="25565" />
+              <option name="hostPort" value="25565" />
+            </DockerPortBindingImpl>
+          </list>
+        </option>
+        <option name="sourceFilePath" value="dev/Dockerfile" />
+        <option name="volumeBindings">
+          <list>
+            <DockerVolumeBindingImpl>
+              <option name="containerPath" value="/data/plugins/LudosCore.jar" />
+              <option name="hostPath" value="C:\Mathurin\EFREI\Assos\EC\Ludos\run\plugins\LudosCore.jar" />
+            </DockerVolumeBindingImpl>
+            <DockerVolumeBindingImpl>
+              <option name="containerPath" value="/data/plugins/LudosCore/games" />
+              <option name="hostPath" value="C:\Mathurin\EFREI\Assos\EC\Ludos\run\plugins\LudosCore\games" />
+            </DockerVolumeBindingImpl>
+          </list>
+        </option>
+      </settings>
+    </deployment>
+    <method v="2">
+      <option name="Gradle.BeforeRunTask" enabled="false" tasks="build" externalProjectPath="$PROJECT_DIR$" vmOptions="" scriptParameters="" />
+    </method>
+  </configuration>
+</component>
+```
+Ouvrez le fichier et cliquez sur le lien sur le bandeau de warning "Open Configuration".
 
 > Afin de réduire la taille du contexte Docker, ajoutez un .dockerignore dans le dossier qui contiens les projets que vous avez cloné et ajoutez les deux lignes:
 > ```
